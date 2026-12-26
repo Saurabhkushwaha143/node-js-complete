@@ -11,7 +11,7 @@ function Signup() {
 
   const  handleSignup = async() => {
     try {
-     const res=await axios.post("http://localhost:4001/api/user/signup",{
+     const res=await axios.post("https://node-js-complete.onrender.com/api/user/signup",{
         username,
         email,
         password

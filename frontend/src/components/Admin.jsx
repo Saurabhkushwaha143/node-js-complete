@@ -16,7 +16,7 @@ function Admin() {
   // Get posts
   const getPosts = async () => {
     try {
-      const response = await fetch("http://localhost:4001/api/fetch");
+      const response = await fetch("https://node-js-complete.onrender.com/api/fetch");
 
       const data = await response.json();
 
@@ -46,7 +46,7 @@ function Admin() {
 
       if (editId) {
         response = await fetch(
-          `http://localhost:4001/api/update/${editId}`,
+          `https://node-js-complete.onrender.com/api/update/${editId}`,
           {
             method: "PUT",
             headers: {
@@ -61,7 +61,7 @@ function Admin() {
         );
       } else {
         response = await fetch(
-          "http://localhost:4001/api/send",
+          "https://node-js-complete.onrender.com/api/send",
           {
             method: "POST",
             headers: {
@@ -109,7 +109,7 @@ function Admin() {
 
     try {
       const response = await fetch(
-        `http://localhost:4001/api/delete/${id}`,
+        `https://node-js-complete.onrender.com/api/delete/${id}`,
         {
           method: "DELETE",
           headers: {

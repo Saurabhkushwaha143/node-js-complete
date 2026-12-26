@@ -12,7 +12,7 @@ function Home() {
       console.log("Calling...")
 
       try {
-        const response = await fetch("https://node-js-complete-course.onrender.com/api/fetch")
+        const response = await fetch("https://node-js-complete.onrender.com/api/fetch")
 
         if (!response.ok) {
           throw new Error("Failed to fetch todos")
